@@ -1,7 +1,11 @@
 git clone git@github.com:uw-it-aca/myuw-selenium.git
+
 cd myuw-selenium/
+
 virtualenv .
+
 pip install -r requirements.txt
+
 django-admin.py startproject project .
 
 edit project/settings.py:
@@ -32,7 +36,9 @@ AUTHENTICATION_BACKENDS = (
 )
 
 RESTCLIENTS_ADMIN_GROUP = "G"
+
 USERSERVICE_ADMIN_GROUP = "G"
+
 MEDIA_URL = "/media/"
 
 project/urls:
