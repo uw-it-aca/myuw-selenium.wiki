@@ -4,6 +4,8 @@ cd myuw-selenium/
 
 virtualenv .
 
+. bin/activate
+
 pip install -r requirements.txt
 
 django-admin.py startproject project .
