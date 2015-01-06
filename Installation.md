@@ -59,6 +59,4 @@ Currently only the myuw improve_coverage branch can be installed via pip.  For n
 
 pip install -e git://github.com/uw-it-aca/myuw.git@qa#egg=MyUW
 
-start selenium: java -jar selenium-server-standalone-2.44.0.jar (in whatever directory that's in)<!--- I don't think this is necessary -->
-
 run tests: REMOTE_USER=javerage python manage.py test myuw_selenium
