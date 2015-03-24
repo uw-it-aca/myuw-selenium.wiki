@@ -1,5 +1,7 @@
 git clone git@github.com:uw-it-aca/myuw-selenium.git
 
+If this is your first time installing, then you will need to install lib32z1-dev, libxslt1-dev, libxml2-dev, and python-dev on your system. 
+
 cd myuw-selenium/
 
 virtualenv .
